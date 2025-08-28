@@ -1,0 +1,163 @@
+/* General Styles */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 0;
+
+  padding: 0;
+
+  background: #d6eaf8; /* Pastel blue */
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+/* Navigation */
+
+nav {
+
+  background: #5dade2;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
+
+nav ul {
+
+  list-style: none;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+nav ul li {
+
+  display: inline;
+
+  margin: 0 15px;
+
+}
+
+nav ul li a {
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+
+nav ul li a:hover {
+
+  text-decoration: underline;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 60px 20px;
+
+  text-align: center;
+
+}
+
+#home {
+
+  background: #aed6f1;
+
+}
+
+#about {
+
+  background: #d6eaf8;
+
+}
+
+#projects {
+
+  background: #a9cce3;
+
+}
+
+#contact {
+
+  background: #d4e6f1;
+
+}
+
+/* Projects */
+
+.project {
+
+  background: #f8f9f9;
+
+  margin: 20px auto;
+
+  padding: 20px;
+
+  width: 80%;
+
+  border-radius: 8px;
+
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+
+}
+
+/* Contact Form */
+
+form input, form textarea, form button {
+
+  display: block;
+
+  width: 80%;
+
+  margin: 10px auto;
+
+  padding: 10px;
+
+  border: 1px solid #5dade2;
+
+  border-radius: 5px;
+
+}
+
+form button {
+
+  background: #5dade2;
+
+  color: white;
+
+  cursor: pointer;
+
+}
+
+form button:hover {
+
+  background: #2e86c1;
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #5dade2;
+
+  color: white;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
